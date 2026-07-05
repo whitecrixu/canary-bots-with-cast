@@ -256,6 +256,10 @@
     <ClCompile Include="..\src\creatures\npcs\npcs.cpp" />
     <ClCompile Include="..\src\creatures\npcs\spawns\spawn_npc.cpp" />
     <ClCompile Include="..\src\account\account.cpp" />
+    <ClCompile Include="..\src\creatures\players\bot\bot_engine.cpp">
+      <AdditionalOptions>/bigobj %(AdditionalOptions)</AdditionalOptions>
+    </ClCompile>
+    <ClCompile Include="..\src\creatures\players\bot\bot_engine_loader.cpp" />
     <ClCompile Include="..\src\creatures\players\grouping\familiars.cpp" />
     <ClCompile Include="..\src\creatures\players\grouping\groups.cpp" />
     <ClCompile Include="..\src\creatures\players\grouping\guild.cpp" />
@@ -277,11 +281,13 @@
     <ClCompile Include="..\src\creatures\players\components\player_title.cpp" />
     <ClCompile Include="..\src\creatures\players\components\player_vip.cpp" />
     <ClCompile Include="..\src\creatures\players\components\wheel\player_wheel.cpp" />
+    <ClCompile Include="..\src\database\botdatabasetasks.cpp" />
     <ClCompile Include="..\src\database\database.cpp" />
     <ClCompile Include="..\src\database\databasemanager.cpp" />
     <ClCompile Include="..\src\database\databasetasks.cpp" />
     <ClCompile Include="..\src\game\functions\game_reload.cpp" />
     <ClCompile Include="..\src\game\game.cpp" />
+    <ClCompile Include="..\src\game\game_bot_market.cpp" />
     <ClCompile Include="..\src\game\bank\bank.cpp" />
     <ClCompile Include="..\src\game\scheduling\task.cpp" />
     <ClCompile Include="..\src\game\scheduling\save_manager.cpp" />
